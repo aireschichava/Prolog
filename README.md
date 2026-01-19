@@ -1,4 +1,6 @@
 # Lógica para Programação - Projeto Prolog
+[![en](https://img.shields.io/badge/lang-en-red.svg)](README_EN.md)
+
 
 ## Funcionalidades
 - **Análise de Dados**: Processamento de bases de conhecimento de estudantes, incluindo cálculo de médias, correlações de Pearson e probabilidades condicionais.
